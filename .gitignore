@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist/
+.build/
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ipynb_checkpoints/
+
+# --- IDE/OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Project outputs ---
+models/
+outputs/
+reports/
+logs/
+
+# --- Data ---
+data/raw/
+data/clean/
+
+# --- Plots/Artifacts (если генерятся автоматически) ---
+*.png
+*.pdf
+
+# --- Security ---
+*.env
+.env.*
+secrets.*
