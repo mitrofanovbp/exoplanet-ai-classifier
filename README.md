@@ -18,6 +18,9 @@ Trained on open NASA datasets, it distinguishes **confirmed planets** from **fal
 This system demonstrates how **AI can assist astronomers** by prioritizing candidates and accelerating discovery.
 
 ---
+## ✅ Results
+* The work process is located in the **video_result** folder
+![](video_result/video_result.mov)
 
 ## 🚀 Key Features
 
